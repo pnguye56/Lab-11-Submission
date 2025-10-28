@@ -1,0 +1,17 @@
+verilog xil_defaultlib -i "../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" --include "C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/6cfa/hdl" --include "../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/5431/hdl/verilog" --include "../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/4e08/hdl/verilog" --include "../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/537f/hdl/verilog" --include "../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/d41f/hdl/verilog" \
+"../../../bd/design_1/ip/design_1_processing_system7_0_0/sim/design_1_processing_system7_0_0.v" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_1/bd_f60c_g_inst_0_gigantic_mux.v" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_1/sim/bd_f60c_g_inst_0.v" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_2/sim/bd_f60c_slot_1_aw_0.v" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_3/sim/bd_f60c_slot_1_w_0.v" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_4/sim/bd_f60c_slot_1_b_0.v" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_5/sim/bd_f60c_slot_1_ar_0.v" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_6/sim/bd_f60c_slot_1_r_0.v" \
+"../../../bd/design_1/ip/design_1_xpm_cdc_gen_0_0/sim/design_1_xpm_cdc_gen_0_0.v" \
+"../../../bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_cc_0/sim/design_1_ps7_0_axi_periph_imp_auto_cc_0.v" \
+"../../../bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_pc_0/sim/design_1_ps7_0_axi_periph_imp_auto_pc_0.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
