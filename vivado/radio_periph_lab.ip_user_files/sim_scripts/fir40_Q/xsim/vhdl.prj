@@ -1,0 +1,14 @@
+vhdl xbip_utils_v3_0_14  \
+"../../../ipstatic/hdl/xbip_utils_v3_0_vh_rfs.vhd" \
+
+vhdl axi_utils_v2_0_10  \
+"../../../ipstatic/hdl/axi_utils_v2_0_vh_rfs.vhd" \
+
+vhdl xbip_pipe_v3_0_10  \
+"../../../ipstatic/hdl/xbip_pipe_v3_0_vh_rfs.vhd" \
+
+vhdl xil_defaultlib  \
+"../../../../radio_periph_lab.gen/sources_1/ip/fir40_Q/sim/fir40_Q.vhd" \
+
+# Do not sort compile order
+nosort

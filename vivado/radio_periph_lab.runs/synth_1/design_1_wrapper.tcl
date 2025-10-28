@@ -56,9 +56,11 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param tcl.statsThreshold 360
 set_param chipscope.maxJobs 2
 set_param general.usePosixSpawnForFork 1
 set_param bd.open.in_stealth_mode 1
+set_msg_config -id {Common 17-41} -limit 10000000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7z020clg400-1
 
@@ -77,8 +79,18 @@ set_property ip_output_repo c:/Users/phill/radio_periph_lab/vivado/radio_periph_
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
+add_files c:/Users/phill/radio_periph_lab/fir1.coe
+add_files c:/Users/phill/radio_periph_lab/fir2.coe
+add_files c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/fir2.coe
+add_files c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/fir1.coe
+add_files c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/ip_repo/full_radio/src/fir2.coe
+add_files c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/ip_repo/full_radio/src/fir1.coe
 read_vhdl -library xil_defaultlib C:/Users/phill/radio_periph_lab/src/toplevel.vhd
 add_files C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.srcs/sources_1/bd/design_1/design_1.bd
+set_property used_in_implementation false [get_files -all c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/50f9/constraints/fir_compiler_v7_2.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/5af9/constraints/fir_compiler_v7_2.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/29b9/constraints/fir_compiler_v7_2.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/23b9/constraints/fir_compiler_v7_2.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0_board.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0_ooc.xdc]

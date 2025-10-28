@@ -16,8 +16,7 @@
 volatile unsigned int * get_a_pointer(unsigned int phys_addr)
 {
     int mem_fd = open("/dev/mem", O_RDWR | O_SYNC);
-    void *map_base = mmap(0, 4096, PROT_READ | PROT_WRITE,
-                          MAP_SHARED, mem_fd, phys_addr);
+    void *map_base = mmap(0, 4096, PROT_READ | PROT_WRITE, MAP_SHARED, mem_fd, phys_addr);
     volatile unsigned int *radio_base = (volatile unsigned int *)map_base;
     return radio_base;
 }
@@ -47,15 +46,10 @@ void play_tune(volatile unsigned int *ptrToRadio)
 {
     int i;
     float freqs[16] = {
-        1760.0,1567.98,1396.91,1318.51,
-        1174.66,1318.51,1396.91,1567.98,
-        1760.0,0,1760.0,0,
-        1760.0,1975.53,2093.0,0
+        1760.0,1567.98,1396.91,1318.51,1174.66,1318.51,1396.91,1567.98,1760.0,0,1760.0,0,1760.0,1975.53,2093.0,0
     };
     float durations[16] = {
-        1,1,1,1,1,1,1,1,
-        .5,0.0001,.5,0.0001,
-        1,1,2,0.0001
+        1,1,1,1,1,1,1,1,.5,0.0001,.5,0.0001,1,1,2,0.0001
     };
 
     for (i = 0; i < 16; i++) {
@@ -95,7 +89,7 @@ int main()
 
     printf("\n\nLab 10 - Phillip Nguyen\n");
 
-    radioTuner_setVolume(my_periph, 0x00005000);
+    radioTuner_setVolume(my_periph, 0x00007FFF);
 
     radioTuner_setTunerWord(my_periph, 0);
 

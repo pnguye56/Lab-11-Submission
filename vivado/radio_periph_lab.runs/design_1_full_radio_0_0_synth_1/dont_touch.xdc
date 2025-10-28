@@ -4,11 +4,59 @@
 # IP: C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.srcs/sources_1/bd/design_1/ip/design_1_full_radio_0_0/design_1_full_radio_0_0.xci
 # IP: The module: 'design_1_full_radio_0_0' is the root of the design. Do not add the DONT_TOUCH constraint.
 
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/50f9/fir40_I.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir40_I || ORIG_REF_NAME==fir40_I} -quiet] -quiet
+
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/5af9/fir40_Q.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir40_Q || ORIG_REF_NAME==fir40_Q} -quiet] -quiet
+
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/29b9/fir64_I.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir64_I || ORIG_REF_NAME==fir64_I} -quiet] -quiet
+
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/23b9/fir64_Q.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir64_Q || ORIG_REF_NAME==fir64_Q} -quiet] -quiet
+
 # IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/src/dds_compiler_0/dds_compiler_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==dds_compiler_0 || ORIG_REF_NAME==dds_compiler_0} -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/50f9/constraints/fir_compiler_v7_2.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir40_I || ORIG_REF_NAME==fir40_I} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/5af9/constraints/fir_compiler_v7_2.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir40_Q || ORIG_REF_NAME==fir40_Q} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/29b9/constraints/fir_compiler_v7_2.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir64_I || ORIG_REF_NAME==fir64_I} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/23b9/constraints/fir_compiler_v7_2.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir64_Q || ORIG_REF_NAME==fir64_Q} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
 
 # IP: C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.srcs/sources_1/bd/design_1/ip/design_1_full_radio_0_0/design_1_full_radio_0_0.xci
 # IP: The module: 'design_1_full_radio_0_0' is the root of the design. Do not add the DONT_TOUCH constraint.
 
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/50f9/fir40_I.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir40_I || ORIG_REF_NAME==fir40_I} -quiet] -quiet
+
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/5af9/fir40_Q.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir40_Q || ORIG_REF_NAME==fir40_Q} -quiet] -quiet
+
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/29b9/fir64_I.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir64_I || ORIG_REF_NAME==fir64_I} -quiet] -quiet
+
+# IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/23b9/fir64_Q.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==fir64_Q || ORIG_REF_NAME==fir64_Q} -quiet] -quiet
+
 # IP: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/src/dds_compiler_0/dds_compiler_0.xci
 #dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==dds_compiler_0 || ORIG_REF_NAME==dds_compiler_0} -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/50f9/constraints/fir_compiler_v7_2.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir40_I || ORIG_REF_NAME==fir40_I} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/5af9/constraints/fir_compiler_v7_2.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir40_Q || ORIG_REF_NAME==fir40_Q} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/29b9/constraints/fir_compiler_v7_2.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir64_I || ORIG_REF_NAME==fir64_I} -quiet] {/U0 } ]/U0 ] -quiet] -quiet
+
+# XDC: c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/23b9/constraints/fir_compiler_v7_2.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==fir64_Q || ORIG_REF_NAME==fir64_Q} -quiet] {/U0 } ]/U0 ] -quiet] -quiet

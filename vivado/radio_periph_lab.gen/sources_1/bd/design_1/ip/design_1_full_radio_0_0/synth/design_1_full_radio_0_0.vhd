@@ -47,14 +47,11 @@
 -- DO NOT MODIFY THIS FILE.
 
 -- IP VLNV: jhu.edu:user:full_radio:1.0
--- IP Revision: 18
+-- IP Revision: 40
 
 LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;
 USE ieee.numeric_std.ALL;
-
-LIBRARY xil_defaultlib;
-USE xil_defaultlib.full_radio_v1_0;
 
 ENTITY design_1_full_radio_0_0 IS
   PORT (

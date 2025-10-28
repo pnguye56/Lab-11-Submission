@@ -266,7 +266,7 @@
     "components": {
       "full_radio_0": {
         "vlnv": "jhu.edu:user:full_radio:1.0",
-        "ip_revision": "18",
+        "ip_revision": "40",
         "xci_name": "design_1_full_radio_0_0",
         "xci_path": "ip\\design_1_full_radio_0_0\\design_1_full_radio_0_0.xci",
         "inst_hier_path": "full_radio_0",

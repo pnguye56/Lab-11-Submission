@@ -11,6 +11,7 @@ vlib questa_lib/msim/xbip_pipe_v3_0_10
 vlib questa_lib/msim/floating_point_v7_1_20
 vlib questa_lib/msim/dds_compiler_v6_0_27
 vlib questa_lib/msim/xil_defaultlib
+vlib questa_lib/msim/fir_compiler_v7_2_24
 vlib questa_lib/msim/axi_infrastructure_v1_1_0
 vlib questa_lib/msim/axi_vip_v1_1_21
 vlib questa_lib/msim/processing_system7_vip_v1_0_23
@@ -35,6 +36,7 @@ vmap xbip_pipe_v3_0_10 questa_lib/msim/xbip_pipe_v3_0_10
 vmap floating_point_v7_1_20 questa_lib/msim/floating_point_v7_1_20
 vmap dds_compiler_v6_0_27 questa_lib/msim/dds_compiler_v6_0_27
 vmap xil_defaultlib questa_lib/msim/xil_defaultlib
+vmap fir_compiler_v7_2_24 questa_lib/msim/fir_compiler_v7_2_24
 vmap axi_infrastructure_v1_1_0 questa_lib/msim/axi_infrastructure_v1_1_0
 vmap axi_vip_v1_1_21 questa_lib/msim/axi_vip_v1_1_21
 vmap processing_system7_vip_v1_0_23 questa_lib/msim/processing_system7_vip_v1_0_23
@@ -127,9 +129,18 @@ vcom -work dds_compiler_v6_0_27  -93  \
 
 vcom -work xil_defaultlib  -93  \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/src/dds_compiler_0/sim/dds_compiler_0.vhd" \
-"../../../bd/design_1/ipshared/a7d8/hdl/full_radio_v1_0_S00_AXI.vhd" \
-"../../../bd/design_1/ipshared/a7d8/hdl/full_radio_v1_0.vhd" \
-"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/a7d8/hdl/radio_chain.vhd" \
+
+vcom -work fir_compiler_v7_2_24  -93  \
+"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/23b9/hdl/fir_compiler_v7_2_vh_rfs.vhd" \
+
+vcom -work xil_defaultlib  -93  \
+"../../../bd/design_1/ip/design_1_full_radio_0_0/23b9/sim/fir64_Q.vhd" \
+"../../../bd/design_1/ip/design_1_full_radio_0_0/29b9/sim/fir64_I.vhd" \
+"../../../bd/design_1/ip/design_1_full_radio_0_0/5af9/sim/fir40_Q.vhd" \
+"../../../bd/design_1/ip/design_1_full_radio_0_0/50f9/sim/fir40_I.vhd" \
+"../../../bd/design_1/ipshared/b2a0/hdl/full_radio_v1_0_S00_AXI.vhd" \
+"../../../bd/design_1/ipshared/b2a0/hdl/full_radio_v1_0.vhd" \
+"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/b2a0/hdl/radio_chain.vhd" \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/sim/design_1_full_radio_0_0.vhd" \
 "../../../bd/design_1/ipshared/e8d1/src/clkdivider.vhd" \
 "../../../bd/design_1/ipshared/e8d1/src/low_level_dac_if.vhd" \

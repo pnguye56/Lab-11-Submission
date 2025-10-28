@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date         : Mon Oct 27 17:39:56 2025
+| Date         : Tue Oct 28 13:39:49 2025
 | Host         : DESKTOP-2G2NMFR running 64-bit major release  (build 9200)
 | Command      : report_utilization -file design_1_full_radio_0_0_utilization_synth.rpt -pb design_1_full_radio_0_0_utilization_synth.pb
 | Design       : design_1_full_radio_0_0
@@ -31,13 +31,13 @@ Table of Contents
 +----------------------------+------+-------+------------+-----------+-------+
 |          Site Type         | Used | Fixed | Prohibited | Available | Util% |
 +----------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*                |  248 |     0 |          0 |     53200 |  0.47 |
-|   LUT as Logic             |  244 |     0 |          0 |     53200 |  0.46 |
-|   LUT as Memory            |    4 |     0 |          0 |     17400 |  0.02 |
-|     LUT as Distributed RAM |    0 |     0 |            |           |       |
-|     LUT as Shift Register  |    4 |     0 |            |           |       |
-| Slice Registers            |  510 |     0 |          0 |    106400 |  0.48 |
-|   Register as Flip Flop    |  510 |     0 |          0 |    106400 |  0.48 |
+| Slice LUTs*                | 1596 |     0 |          0 |     53200 |  3.00 |
+|   LUT as Logic             |  716 |     0 |          0 |     53200 |  1.35 |
+|   LUT as Memory            |  880 |     0 |          0 |     17400 |  5.06 |
+|     LUT as Distributed RAM |  176 |     0 |            |           |       |
+|     LUT as Shift Register  |  704 |     0 |            |           |       |
+| Slice Registers            | 1656 |     0 |          0 |    106400 |  1.56 |
+|   Register as Flip Flop    | 1656 |     0 |          0 |    106400 |  1.56 |
 |   Register as Latch        |    0 |     0 |          0 |    106400 |  0.00 |
 | F7 Muxes                   |    0 |     0 |          0 |     26600 |  0.00 |
 | F8 Muxes                   |    0 |     0 |          0 |     13300 |  0.00 |
@@ -61,8 +61,8 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
-| 7     |          Yes |         Set |            - |
-| 503   |          Yes |       Reset |            - |
+| 83    |          Yes |         Set |            - |
+| 1573  |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -72,11 +72,11 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-------------------+------+-------+------------+-----------+-------+
 |     Site Type     | Used | Fixed | Prohibited | Available | Util% |
 +-------------------+------+-------+------------+-----------+-------+
-| Block RAM Tile    |   15 |     0 |          0 |       140 | 10.71 |
+| Block RAM Tile    |   17 |     0 |          0 |       140 | 12.14 |
 |   RAMB36/FIFO*    |   14 |     0 |          0 |       140 | 10.00 |
 |     RAMB36E1 only |   14 |       |            |           |       |
-|   RAMB18          |    2 |     0 |          0 |       280 |  0.71 |
-|     RAMB18E1 only |    2 |       |            |           |       |
+|   RAMB18          |    6 |     0 |          0 |       280 |  2.14 |
+|     RAMB18E1 only |    6 |       |            |           |       |
 +-------------------+------+-------+------------+-----------+-------+
 * Note: Each Block RAM Tile only has one FIFO logic available and therefore can accommodate only one FIFO36E1 or one FIFO18E1. However, if a FIFO18E1 occupies a Block RAM Tile, that tile can still accommodate a RAMB18E1
 
@@ -87,8 +87,8 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------------+------+-------+------------+-----------+-------+
 |    Site Type   | Used | Fixed | Prohibited | Available | Util% |
 +----------------+------+-------+------------+-----------+-------+
-| DSPs           |    6 |     0 |          0 |       220 |  2.73 |
-|   DSP48E1 only |    6 |       |            |           |       |
+| DSPs           |   16 |     0 |          0 |       220 |  7.27 |
+|   DSP48E1 only |   16 |       |            |           |       |
 +----------------+------+-------+------------+-----------+-------+
 
 
@@ -154,19 +154,21 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| FDRE     |  503 |        Flop & Latch |
-| LUT2     |  136 |                 LUT |
-| LUT6     |   60 |                 LUT |
-| LUT3     |   35 |                 LUT |
-| LUT4     |   32 |                 LUT |
-| CARRY4   |   22 |          CarryLogic |
+| FDRE     | 1573 |        Flop & Latch |
+| SRL16E   |  384 |  Distributed Memory |
+| SRLC32E  |  320 |  Distributed Memory |
+| LUT2     |  250 |                 LUT |
+| LUT3     |  217 |                 LUT |
+| LUT6     |  186 |                 LUT |
+| RAMD64E  |  176 |  Distributed Memory |
+| LUT4     |  122 |                 LUT |
+| FDSE     |   83 |        Flop & Latch |
+| LUT5     |   66 |                 LUT |
+| LUT1     |   38 |                 LUT |
+| CARRY4   |   34 |          CarryLogic |
+| DSP48E1  |   16 |    Block Arithmetic |
 | RAMB36E1 |   14 |        Block Memory |
-| LUT5     |   14 |                 LUT |
-| FDSE     |    7 |        Flop & Latch |
-| DSP48E1  |    6 |    Block Arithmetic |
-| SRL16E   |    4 |  Distributed Memory |
-| LUT1     |    4 |                 LUT |
-| RAMB18E1 |    2 |        Block Memory |
+| RAMB18E1 |    6 |        Block Memory |
 +----------+------+---------------------+
 
 
