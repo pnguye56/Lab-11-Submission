@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/design_1_full_radio_0_0_synth_1'
+HD_PWD='C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/design_1_full_radio_0_0_synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

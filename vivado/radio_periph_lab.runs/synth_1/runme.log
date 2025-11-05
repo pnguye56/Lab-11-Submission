@@ -8,16 +8,20 @@
   **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Tue Oct 28 13:51:23 2025
+  **** Start of session at: Mon Nov  3 12:27:10 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source design_1_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:13 . Memory (MB): peak = 482.984 ; gain = 211.465
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/phill/radio_periph_lab/ip_repo'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/ip_repo'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
-Command: read_checkpoint -auto_incremental -incremental C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.cache/ip 
+add_files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 555.605 ; gain = 67.633
+Command: read_checkpoint -auto_incremental -incremental C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
 Command: synth_design -top design_1_wrapper -part xc7z020clg400-1
 Starting synth_design
@@ -28,111 +32,111 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 21912
+INFO: [Synth 8-7075] Helper process launched with PID 12216
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1287.000 ; gain = 493.570
+Starting RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1289.238 ; gain = 493.531
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'design_1_wrapper' [C:/Users/phill/radio_periph_lab/src/toplevel.vhd:48]
-INFO: [Synth 8-3491] module 'IOBUF' declared at 'C:/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:81434' bound to instance 'IIC_0_scl_iobuf' of component 'IOBUF' [C:/Users/phill/radio_periph_lab/src/toplevel.vhd:100]
+INFO: [Synth 8-638] synthesizing module 'design_1_wrapper' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.vhd:48]
+INFO: [Synth 8-3491] module 'IOBUF' declared at 'C:/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:81434' bound to instance 'IIC_0_scl_iobuf' of component 'IOBUF' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.vhd:100]
 INFO: [Synth 8-6157] synthesizing module 'IOBUF' [C:/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:81434]
 INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (0#1) [C:/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:81434]
-INFO: [Synth 8-3491] module 'IOBUF' declared at 'C:/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:81434' bound to instance 'IIC_0_sda_iobuf' of component 'IOBUF' [C:/Users/phill/radio_periph_lab/src/toplevel.vhd:107]
-INFO: [Synth 8-3491] module 'design_1' declared at 'c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:557' bound to instance 'design_1_i' of component 'design_1' [C:/Users/phill/radio_periph_lab/src/toplevel.vhd:114]
-INFO: [Synth 8-638] synthesizing module 'design_1' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:598]
-INFO: [Synth 8-3491] module 'design_1_full_radio_0_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_full_radio_0_0_stub.vhdl:6' bound to instance 'full_radio_0' of component 'design_1_full_radio_0_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:913]
-INFO: [Synth 8-638] synthesizing module 'design_1_full_radio_0_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_full_radio_0_0_stub.vhdl:39]
-INFO: [Synth 8-3491] module 'design_1_lowlevel_dac_intfc_0_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_lowlevel_dac_intfc_0_0_stub.vhdl:6' bound to instance 'lowlevel_dac_intfc_0' of component 'design_1_lowlevel_dac_intfc_0_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:939]
-INFO: [Synth 8-638] synthesizing module 'design_1_lowlevel_dac_intfc_0_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_lowlevel_dac_intfc_0_0_stub.vhdl:27]
-INFO: [Synth 8-3491] module 'design_1_processing_system7_0_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_processing_system7_0_0_stub.vhdl:6' bound to instance 'processing_system7_0' of component 'design_1_processing_system7_0_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:951]
-INFO: [Synth 8-638] synthesizing module 'design_1_processing_system7_0_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_processing_system7_0_0_stub.vhdl:89]
-INFO: [Synth 8-638] synthesizing module 'design_1_ps7_0_axi_periph_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:486]
-INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_UYSKKA' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:81]
-INFO: [Synth 8-3491] module 'design_1_ps7_0_axi_periph_imp_auto_cc_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_cc_0_stub.vhdl:6' bound to instance 'auto_cc' of component 'design_1_ps7_0_axi_periph_imp_auto_cc_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:268]
-INFO: [Synth 8-638] synthesizing module 'design_1_ps7_0_axi_periph_imp_auto_cc_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_cc_0_stub.vhdl:98]
-INFO: [Synth 8-3491] module 'design_1_ps7_0_axi_periph_imp_auto_pc_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_pc_0_stub.vhdl:6' bound to instance 'auto_pc' of component 'design_1_ps7_0_axi_periph_imp_auto_pc_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:351]
-INFO: [Synth 8-638] synthesizing module 'design_1_ps7_0_axi_periph_imp_auto_pc_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_pc_0_stub.vhdl:77]
-INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_UYSKKA' (0#1) [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:81]
-INFO: [Synth 8-256] done synthesizing module 'design_1_ps7_0_axi_periph_0' (0#1) [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:486]
-INFO: [Synth 8-3491] module 'design_1_rst_ps7_0_125M_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_rst_ps7_0_125M_0_stub.vhdl:6' bound to instance 'rst_ps7_0_125M' of component 'design_1_rst_ps7_0_125M_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:1091]
-INFO: [Synth 8-638] synthesizing module 'design_1_rst_ps7_0_125M_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_rst_ps7_0_125M_0_stub.vhdl:28]
-INFO: [Synth 8-3491] module 'design_1_system_ila_0_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_system_ila_0_0_stub.vhdl:6' bound to instance 'system_ila_0' of component 'design_1_system_ila_0_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:1104]
-INFO: [Synth 8-638] synthesizing module 'design_1_system_ila_0_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_system_ila_0_0_stub.vhdl:42]
-INFO: [Synth 8-3491] module 'design_1_xpm_cdc_gen_0_0' declared at 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_xpm_cdc_gen_0_0_stub.vhdl:6' bound to instance 'xpm_cdc_gen_0' of component 'design_1_xpm_cdc_gen_0_0' [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:1131]
-INFO: [Synth 8-638] synthesizing module 'design_1_xpm_cdc_gen_0_0' [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-2980-DESKTOP-2G2NMFR/realtime/design_1_xpm_cdc_gen_0_0_stub.vhdl:21]
-INFO: [Synth 8-256] done synthesizing module 'design_1' (0#1) [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:598]
-INFO: [Synth 8-256] done synthesizing module 'design_1_wrapper' (0#1) [C:/Users/phill/radio_periph_lab/src/toplevel.vhd:48]
+INFO: [Synth 8-3491] module 'IOBUF' declared at 'C:/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:81434' bound to instance 'IIC_0_sda_iobuf' of component 'IOBUF' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.vhd:107]
+INFO: [Synth 8-3491] module 'design_1' declared at 'c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:557' bound to instance 'design_1_i' of component 'design_1' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.vhd:114]
+INFO: [Synth 8-638] synthesizing module 'design_1' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:598]
+INFO: [Synth 8-3491] module 'design_1_full_radio_0_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_full_radio_0_0_stub.vhdl:6' bound to instance 'full_radio_0' of component 'design_1_full_radio_0_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:918]
+INFO: [Synth 8-638] synthesizing module 'design_1_full_radio_0_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_full_radio_0_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'design_1_lowlevel_dac_intfc_0_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_lowlevel_dac_intfc_0_0_stub.vhdl:6' bound to instance 'lowlevel_dac_intfc_0' of component 'design_1_lowlevel_dac_intfc_0_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:948]
+INFO: [Synth 8-638] synthesizing module 'design_1_lowlevel_dac_intfc_0_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_lowlevel_dac_intfc_0_0_stub.vhdl:27]
+INFO: [Synth 8-3491] module 'design_1_processing_system7_0_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_processing_system7_0_0_stub.vhdl:6' bound to instance 'processing_system7_0' of component 'design_1_processing_system7_0_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:960]
+INFO: [Synth 8-638] synthesizing module 'design_1_processing_system7_0_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_processing_system7_0_0_stub.vhdl:89]
+INFO: [Synth 8-638] synthesizing module 'design_1_ps7_0_axi_periph_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:486]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_UYSKKA' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:81]
+INFO: [Synth 8-3491] module 'design_1_ps7_0_axi_periph_imp_auto_cc_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_cc_0_stub.vhdl:6' bound to instance 'auto_cc' of component 'design_1_ps7_0_axi_periph_imp_auto_cc_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:268]
+INFO: [Synth 8-638] synthesizing module 'design_1_ps7_0_axi_periph_imp_auto_cc_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_cc_0_stub.vhdl:98]
+INFO: [Synth 8-3491] module 'design_1_ps7_0_axi_periph_imp_auto_pc_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_pc_0_stub.vhdl:6' bound to instance 'auto_pc' of component 'design_1_ps7_0_axi_periph_imp_auto_pc_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:351]
+INFO: [Synth 8-638] synthesizing module 'design_1_ps7_0_axi_periph_imp_auto_pc_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_ps7_0_axi_periph_imp_auto_pc_0_stub.vhdl:77]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_UYSKKA' (0#1) [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:81]
+INFO: [Synth 8-256] done synthesizing module 'design_1_ps7_0_axi_periph_0' (0#1) [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:486]
+INFO: [Synth 8-3491] module 'design_1_rst_ps7_0_125M_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_rst_ps7_0_125M_0_stub.vhdl:6' bound to instance 'rst_ps7_0_125M' of component 'design_1_rst_ps7_0_125M_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:1100]
+INFO: [Synth 8-638] synthesizing module 'design_1_rst_ps7_0_125M_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_rst_ps7_0_125M_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'design_1_system_ila_0_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_system_ila_0_0_stub.vhdl:6' bound to instance 'system_ila_0' of component 'design_1_system_ila_0_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:1113]
+INFO: [Synth 8-638] synthesizing module 'design_1_system_ila_0_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_system_ila_0_0_stub.vhdl:42]
+INFO: [Synth 8-3491] module 'design_1_xpm_cdc_gen_0_0' declared at 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_xpm_cdc_gen_0_0_stub.vhdl:6' bound to instance 'xpm_cdc_gen_0' of component 'design_1_xpm_cdc_gen_0_0' [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:1140]
+INFO: [Synth 8-638] synthesizing module 'design_1_xpm_cdc_gen_0_0' [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/.Xil/Vivado-5500-DESKTOP-2G2NMFR/realtime/design_1_xpm_cdc_gen_0_0_stub.vhdl:21]
+INFO: [Synth 8-256] done synthesizing module 'design_1' (0#1) [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/synth/design_1.vhd:598]
+INFO: [Synth 8-256] done synthesizing module 'design_1_wrapper' (0#1) [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.vhd:48]
 WARNING: [Synth 8-3917] design design_1_wrapper has port ac_muten driven by constant 1
 WARNING: [Synth 8-7129] Port ACLK in module design_1_ps7_0_axi_periph_0 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port ARESETN in module design_1_ps7_0_axi_periph_0 is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished RTL Elaboration : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1411.832 ; gain = 616.125
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1411.832 ; gain = 616.125
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1411.832 ; gain = 616.125
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 1409.082 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1411.832 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/design_1_full_radio_0_0/design_1_full_radio_0_0_in_context.xdc] for cell 'design_1_i/full_radio_0'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/design_1_full_radio_0_0/design_1_full_radio_0_0_in_context.xdc] for cell 'design_1_i/full_radio_0'
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0_in_context.xdc] for cell 'design_1_i/lowlevel_dac_intfc_0'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0_in_context.xdc] for cell 'design_1_i/lowlevel_dac_intfc_0'
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_cc'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_cc'
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_pc'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_pc'
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_125M'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_125M'
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0/design_1_system_ila_0_0_in_context.xdc] for cell 'design_1_i/system_ila_0'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0/design_1_system_ila_0_0_in_context.xdc] for cell 'design_1_i/system_ila_0'
-Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0_in_context.xdc] for cell 'design_1_i/xpm_cdc_gen_0'
-Finished Parsing XDC File [c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0_in_context.xdc] for cell 'design_1_i/xpm_cdc_gen_0'
-Parsing XDC File [C:/Users/phill/radio_periph_lab/src/toplevel.xdc]
-Finished Parsing XDC File [C:/Users/phill/radio_periph_lab/src/toplevel.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/phill/radio_periph_lab/src/toplevel.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/design_1_full_radio_0_0/design_1_full_radio_0_0_in_context.xdc] for cell 'design_1_i/full_radio_0'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_full_radio_0_0/design_1_full_radio_0_0/design_1_full_radio_0_0_in_context.xdc] for cell 'design_1_i/full_radio_0'
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0_in_context.xdc] for cell 'design_1_i/lowlevel_dac_intfc_0'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0_in_context.xdc] for cell 'design_1_i/lowlevel_dac_intfc_0'
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_cc'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0/design_1_ps7_0_axi_periph_imp_auto_cc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_cc'
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_pc'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0/design_1_ps7_0_axi_periph_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_pc'
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_125M'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0/design_1_rst_ps7_0_125M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_125M'
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0/design_1_system_ila_0_0_in_context.xdc] for cell 'design_1_i/system_ila_0'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0/design_1_system_ila_0_0_in_context.xdc] for cell 'design_1_i/system_ila_0'
+Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0_in_context.xdc] for cell 'design_1_i/xpm_cdc_gen_0'
+Finished Parsing XDC File [c:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0/design_1_xpm_cdc_gen_0_0_in_context.xdc] for cell 'design_1_i/xpm_cdc_gen_0'
+Parsing XDC File [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.xdc]
+Finished Parsing XDC File [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/src/toplevel.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/dont_touch.xdc]
-Finished Parsing XDC File [C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/dont_touch.xdc]
+Parsing XDC File [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1409.082 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1411.832 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 2 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 2 instances
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1409.082 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1411.832 ; gain = 0.000
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished Constraint Validation : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1411.832 ; gain = 616.125
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1411.832 ; gain = 616.125
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 1411.832 ; gain = 616.125
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:32 ; elapsed = 00:00:35 . Memory (MB): peak = 1411.832 ; gain = 616.125
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -158,25 +162,25 @@ WARNING: [Synth 8-3917] design design_1_wrapper has port ac_muten driven by cons
 WARNING: [Synth 8-7129] Port ACLK in module design_1_ps7_0_axi_periph_0 is either unconnected or has no load
 WARNING: [Synth 8-7129] Port ARESETN in module design_1_ps7_0_axi_periph_0 is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1409.082 ; gain = 615.652
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:38 . Memory (MB): peak = 1413.473 ; gain = 617.766
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:43 . Memory (MB): peak = 1582.160 ; gain = 788.730
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:44 ; elapsed = 00:00:48 . Memory (MB): peak = 1589.254 ; gain = 793.547
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:41 ; elapsed = 00:00:44 . Memory (MB): peak = 1582.914 ; gain = 789.484
+Finished Timing Optimization : Time (s): cpu = 00:00:44 ; elapsed = 00:00:48 . Memory (MB): peak = 1589.965 ; gain = 794.258
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:41 ; elapsed = 00:00:44 . Memory (MB): peak = 1593.047 ; gain = 799.617
+Finished Technology Mapping : Time (s): cpu = 00:00:44 ; elapsed = 00:00:48 . Memory (MB): peak = 1600.090 ; gain = 804.383
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -194,37 +198,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Finished IO Insertion : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:47 ; elapsed = 00:00:51 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -261,29 +265,28 @@ Report Cell Usage:
 |11    |OBUF                                         |     5|
 +------+---------------------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:47 ; elapsed = 00:00:51 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:51 ; elapsed = 00:00:56 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:31 ; elapsed = 00:00:46 . Memory (MB): peak = 1827.234 ; gain = 1033.805
-Synthesis Optimization Complete : Time (s): cpu = 00:00:48 ; elapsed = 00:00:51 . Memory (MB): peak = 1827.234 ; gain = 1033.805
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:32 ; elapsed = 00:00:52 . Memory (MB): peak = 1834.324 ; gain = 1038.617
+Synthesis Optimization Complete : Time (s): cpu = 00:00:51 ; elapsed = 00:00:57 . Memory (MB): peak = 1834.324 ; gain = 1038.617
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1827.234 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1834.324 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1837.504 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1834.324 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 2 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 2 instances
 
-Synth Design complete | Checksum: d43b4cca
+Synth Design complete | Checksum: de6c056a
 INFO: [Common 17-83] Releasing license: Synthesis
-55 Infos, 7 Warnings, 0 Critical Warnings and 0 Errors encountered.
+55 Infos, 8 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-INFO: [Common 17-600] The following parameters have non-default value.
-tcl.statsThreshold
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1837.504 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/synth_1/design_1_wrapper.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:56 ; elapsed = 00:01:06 . Memory (MB): peak = 1834.324 ; gain = 1267.023
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1834.324 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/synth_1/design_1_wrapper.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Tue Oct 28 13:52:41 2025...
+INFO: [Common 17-206] Exiting Vivado at Mon Nov  3 12:28:41 2025...

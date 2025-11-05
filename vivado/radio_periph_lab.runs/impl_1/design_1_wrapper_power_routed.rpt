@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-| Date             : Tue Oct 28 13:56:46 2025
+| Date             : Mon Nov  3 12:34:09 2025
 | Host             : DESKTOP-2G2NMFR running 64-bit major release  (build 9200)
 | Command          : report_power -file design_1_wrapper_power_routed.rpt -pb design_1_wrapper_power_summary_routed.pb -rpx design_1_wrapper_power_routed.rpx
 | Design           : design_1_wrapper
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.728        |
+| Total On-Chip Power (W)  | 1.792        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.581        |
-| Device Static (W)        | 0.147        |
+| Dynamic (W)              | 1.643        |
+| Device Static (W)        | 0.149        |
 | Effective TJA (C/W)      | 11.5         |
-| Max Ambient (C)          | 65.1         |
-| Junction Temperature (C) | 44.9         |
+| Max Ambient (C)          | 64.3         |
+| Junction Temperature (C) | 45.7         |
 | Confidence Level         | Medium       |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,22 +52,22 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
-| Clocks                   |     0.041 |        5 |       --- |             --- |
-| Slice Logic              |     0.012 |    16366 |       --- |             --- |
-|   LUT as Logic           |     0.009 |     3861 |     53200 |            7.26 |
-|   Register               |     0.001 |     7540 |    106400 |            7.09 |
-|   LUT as Distributed RAM |     0.001 |      334 |     17400 |            1.92 |
-|   LUT as Shift Register  |    <0.001 |      952 |     17400 |            5.47 |
-|   CARRY4                 |    <0.001 |      177 |     13300 |            1.33 |
-|   F7/F8 Muxes            |    <0.001 |      122 |     53200 |            0.23 |
-|   Others                 |     0.000 |     1911 |       --- |             --- |
-| Signals                  |     0.022 |    10783 |       --- |             --- |
+| Clocks                   |     0.047 |        5 |       --- |             --- |
+| Slice Logic              |     0.038 |    20692 |       --- |             --- |
+|   LUT as Distributed RAM |     0.019 |     3150 |     17400 |           18.10 |
+|   LUT as Logic           |     0.016 |     4607 |     53200 |            8.66 |
+|   Register               |     0.001 |     7834 |    106400 |            7.36 |
+|   LUT as Shift Register  |    <0.001 |      954 |     17400 |            5.48 |
+|   F7/F8 Muxes            |    <0.001 |      507 |     53200 |            0.95 |
+|   CARRY4                 |    <0.001 |      203 |     13300 |            1.53 |
+|   Others                 |     0.000 |     1913 |       --- |             --- |
+| Signals                  |     0.052 |    13493 |       --- |             --- |
 | Block RAM                |     0.084 |       21 |       140 |           15.00 |
 | DSPs                     |     0.018 |       16 |       220 |            7.27 |
 | I/O                      |     0.003 |        8 |       125 |            6.40 |
 | PS7                      |     1.401 |        1 |       --- |             --- |
-| Static Power             |     0.147 |          |           |                 |
-| Total                    |     1.728 |          |           |                 |
+| Static Power             |     0.149 |          |           |                 |
+| Total                    |     1.792 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -77,8 +77,8 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.186 |       0.170 |      0.016 |       NA    | Unspecified | NA         |
-| Vccaux    |       1.800 |     0.015 |       0.000 |      0.015 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.249 |       0.232 |      0.016 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.016 |       0.000 |      0.016 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.002 |       0.001 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -155,21 +155,21 @@ Table of Contents
 +--------------------------+-----------+
 | Name                     | Power (W) |
 +--------------------------+-----------+
-| design_1_wrapper         |     1.581 |
+| design_1_wrapper         |     1.643 |
 |   IIC_0_scl_iobuf        |     0.001 |
 |   IIC_0_sda_iobuf        |     0.001 |
 |   dbg_hub                |     0.003 |
 |     inst                 |     0.003 |
 |       BSCANID.u_xsdbm_id |     0.003 |
-|   design_1_i             |     1.575 |
-|     full_radio_0         |     0.129 |
-|       U0                 |     0.129 |
-|     processing_system7_0 |     1.401 |
-|       inst               |     1.401 |
-|     ps7_0_axi_periph     |     0.015 |
-|       s00_couplers       |     0.015 |
-|     system_ila_0         |     0.028 |
-|       U0                 |     0.028 |
+|   design_1_i             |     1.636 |
+|     full_radio_0         |     0.192 |
+|       U0                 |     0.192 |
+|     processing_system7_0 |     1.402 |
+|       inst               |     1.402 |
+|     ps7_0_axi_periph     |     0.016 |
+|       s00_couplers       |     0.016 |
+|     system_ila_0         |     0.026 |
+|       U0                 |     0.026 |
 +--------------------------+-----------+
 
 

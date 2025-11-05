@@ -3,12 +3,12 @@
 # SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
 # IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
 # SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-# Start of session at: Fri Oct 31 08:45:33 2025
-# Process ID         : 7012
-# Current directory  : C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/impl_1
+# Start of session at: Mon Nov  3 12:28:48 2025
+# Process ID         : 19856
+# Current directory  : C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/impl_1
 # Command line       : vivado.exe -log design_1_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source design_1_wrapper.tcl -notrace
-# Log file           : C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/impl_1/design_1_wrapper.vdi
-# Journal file       : C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/impl_1\vivado.jou
+# Log file           : C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/impl_1/design_1_wrapper.vdi
+# Journal file       : C:/Users/phill/OneDrive/Desktop/Lab-10-Submission/vivado/radio_periph_lab.runs/impl_1\vivado.jou
 # Running On         : DESKTOP-2G2NMFR
 # Platform           : Windows Server 2016 or Windows 10
 # Operating System   : 26100
@@ -17,8 +17,8 @@
 # CPU Physical cores : 4
 # CPU Logical cores  : 8
 # Host memory        : 16873 MB
-# Swap memory        : 6710 MB
-# Total Virtual      : 23584 MB
-# Available Virtual  : 12213 MB
+# Swap memory        : 7247 MB
+# Total Virtual      : 24121 MB
+# Available Virtual  : 5384 MB
 #-----------------------------------------------------------
 source design_1_wrapper.tcl -notrace

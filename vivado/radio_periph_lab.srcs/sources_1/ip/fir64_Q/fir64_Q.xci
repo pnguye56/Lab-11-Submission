@@ -5,7 +5,7 @@
     "cell_name": "u_radio_chain/u_fir64_Q",
     "component_reference": "xilinx.com:ip:fir_compiler:7.2",
     "ip_revision": "24",
-    "gen_directory": "../../../../../../../../users/phill/radio_periph_lab/vivado/radio_periph_lab.tmp/full_radio_v1_0_project/full_radio_v1_0_project.gen/sources_1/ip/fir64_Q",
+    "gen_directory": "../../../../../../../../../../users/phill/onedrive/desktop/lab-10-submission/vivado/radio_periph_lab.tmp/full_radio_v1_0_project/full_radio_v1_0_project.gen/sources_1/ip/fir64_Q",
     "parameters": {
       "component_parameters": {
         "Component_Name": [ { "value": "fir64_Q", "resolve_type": "user", "usage": "all" } ],
@@ -179,7 +179,7 @@
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
         "IPREVISION": [ { "value": "24" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "../../../../../../../../users/phill/radio_periph_lab/vivado/radio_periph_lab.tmp/full_radio_v1_0_project/full_radio_v1_0_project.gen/sources_1/ip/fir64_Q" } ],
+        "OUTPUTDIR": [ { "value": "../../../../../../../../../../users/phill/onedrive/desktop/lab-10-submission/vivado/radio_periph_lab.tmp/full_radio_v1_0_project/full_radio_v1_0_project.gen/sources_1/ip/fir64_Q" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
         "SWVERSION": [ { "value": "2025.1" } ],

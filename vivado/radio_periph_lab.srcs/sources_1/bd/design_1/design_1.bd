@@ -266,7 +266,7 @@
     "components": {
       "full_radio_0": {
         "vlnv": "jhu.edu:user:full_radio:1.0",
-        "ip_revision": "40",
+        "ip_revision": "41",
         "xci_name": "design_1_full_radio_0_0",
         "xci_path": "ip\\design_1_full_radio_0_0\\design_1_full_radio_0_0.xci",
         "inst_hier_path": "full_radio_0",
@@ -1901,7 +1901,8 @@
           "processing_system7_0/M_AXI_GP0_ACLK",
           "ps7_0_axi_periph/ACLK",
           "ps7_0_axi_periph/S00_ACLK",
-          "rst_ps7_0_125M/slowest_sync_clk"
+          "rst_ps7_0_125M/slowest_sync_clk",
+          "full_radio_0/m_axis_aclk"
         ]
       },
       "processing_system7_0_FCLK_RESET0_N": {
@@ -1915,7 +1916,8 @@
           "rst_ps7_0_125M/peripheral_aresetn",
           "ps7_0_axi_periph/ARESETN",
           "ps7_0_axi_periph/S00_ARESETN",
-          "xpm_cdc_gen_0/src_rst"
+          "xpm_cdc_gen_0/src_rst",
+          "full_radio_0/m_axis_aresetn"
         ]
       },
       "s00_axi_aclk_0_1": {
