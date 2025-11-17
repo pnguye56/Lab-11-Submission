@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xC989EF51C2BCB13C",
+      "boundary_crc": "0xC82636AE8878B7EB",
       "design_src": "SBD",
       "device": "xc7z020clg400-1",
       "name": "bd_f60c",
@@ -88,7 +88,7 @@
         "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
         "parameters": {
           "ADDR_WIDTH": {
-            "value": "4",
+            "value": "5",
             "value_src": "default"
           },
           "ARUSER_WIDTH": {
@@ -395,7 +395,7 @@
             "value": "0"
           },
           "C_PROBE4_WIDTH": {
-            "value": "4"
+            "value": "5"
           },
           "C_PROBE5_TYPE": {
             "value": "0"
@@ -413,7 +413,7 @@
             "value": "0"
           },
           "C_PROBE7_WIDTH": {
-            "value": "4"
+            "value": "5"
           },
           "C_PROBE8_TYPE": {
             "value": "0"
@@ -483,7 +483,7 @@
             "value": "FT"
           },
           "C_SLOT_1_AXI_ADDR_WIDTH": {
-            "value": "4"
+            "value": "5"
           },
           "C_SLOT_1_AXI_ARUSER_WIDTH": {
             "value": "0"

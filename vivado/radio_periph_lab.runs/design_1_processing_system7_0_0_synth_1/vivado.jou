@@ -3,12 +3,12 @@
 # SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
 # IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
 # SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-# Start of session at: Mon Oct 27 10:41:20 2025
-# Process ID         : 8468
-# Current directory  : C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/design_1_processing_system7_0_0_synth_1
+# Start of session at: Thu Nov  6 13:27:10 2025
+# Process ID         : 18236
+# Current directory  : C:/Users/phill/Lab-11-Progress-Saver/vivado/radio_periph_lab.runs/design_1_processing_system7_0_0_synth_1
 # Command line       : vivado.exe -log design_1_processing_system7_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_processing_system7_0_0.tcl
-# Log file           : C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/design_1_processing_system7_0_0_synth_1/design_1_processing_system7_0_0.vds
-# Journal file       : C:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.runs/design_1_processing_system7_0_0_synth_1\vivado.jou
+# Log file           : C:/Users/phill/Lab-11-Progress-Saver/vivado/radio_periph_lab.runs/design_1_processing_system7_0_0_synth_1/design_1_processing_system7_0_0.vds
+# Journal file       : C:/Users/phill/Lab-11-Progress-Saver/vivado/radio_periph_lab.runs/design_1_processing_system7_0_0_synth_1\vivado.jou
 # Running On         : DESKTOP-2G2NMFR
 # Platform           : Windows Server 2016 or Windows 10
 # Operating System   : 26100
@@ -17,8 +17,8 @@
 # CPU Physical cores : 4
 # CPU Logical cores  : 8
 # Host memory        : 16873 MB
-# Swap memory        : 9126 MB
-# Total Virtual      : 26000 MB
-# Available Virtual  : 9501 MB
+# Swap memory        : 7247 MB
+# Total Virtual      : 24121 MB
+# Available Virtual  : 8468 MB
 #-----------------------------------------------------------
 source design_1_processing_system7_0_0.tcl -notrace

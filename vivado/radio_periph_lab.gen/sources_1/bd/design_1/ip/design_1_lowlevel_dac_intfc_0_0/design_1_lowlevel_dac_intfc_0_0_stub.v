@@ -4,8 +4,8 @@
 // Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
 // Date        : Mon Oct 27 10:43:25 2025
 // Host        : DESKTOP-2G2NMFR running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode synth_stub
-//               c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0_stub.v
+// Command     : write_verilog -force -mode synth_stub -rename_top design_1_lowlevel_dac_intfc_0_0 -prefix
+//               design_1_lowlevel_dac_intfc_0_0_ design_1_lowlevel_dac_intfc_0_0_stub.v
 // Design      : design_1_lowlevel_dac_intfc_0_0
 // Purpose     : Stub declaration of top-level module interface
 // Device      : xc7z020clg400-1

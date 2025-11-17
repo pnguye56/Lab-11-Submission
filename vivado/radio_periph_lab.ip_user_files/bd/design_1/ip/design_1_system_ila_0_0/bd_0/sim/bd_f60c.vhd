@@ -14,11 +14,11 @@ entity bd_f60c is
     SLOT_0_AXIS_tdata : in STD_LOGIC_VECTOR ( 31 downto 0 );
     SLOT_0_AXIS_tlast : in STD_LOGIC;
     SLOT_0_AXIS_tvalid : in STD_LOGIC;
-    SLOT_1_AXI_araddr : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    SLOT_1_AXI_araddr : in STD_LOGIC_VECTOR ( 4 downto 0 );
     SLOT_1_AXI_arprot : in STD_LOGIC_VECTOR ( 2 downto 0 );
     SLOT_1_AXI_arready : in STD_LOGIC;
     SLOT_1_AXI_arvalid : in STD_LOGIC;
-    SLOT_1_AXI_awaddr : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    SLOT_1_AXI_awaddr : in STD_LOGIC_VECTOR ( 4 downto 0 );
     SLOT_1_AXI_awprot : in STD_LOGIC_VECTOR ( 2 downto 0 );
     SLOT_1_AXI_awready : in STD_LOGIC;
     SLOT_1_AXI_awvalid : in STD_LOGIC;
@@ -50,10 +50,10 @@ architecture STRUCTURE of bd_f60c is
     probe1 : in STD_LOGIC_VECTOR ( 0 to 0 );
     probe2 : in STD_LOGIC_VECTOR ( 0 to 0 );
     probe3 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    probe4 : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    probe4 : in STD_LOGIC_VECTOR ( 4 downto 0 );
     probe5 : in STD_LOGIC_VECTOR ( 2 downto 0 );
     probe6 : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    probe7 : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    probe7 : in STD_LOGIC_VECTOR ( 4 downto 0 );
     probe8 : in STD_LOGIC_VECTOR ( 2 downto 0 );
     probe9 : in STD_LOGIC_VECTOR ( 1 downto 0 );
     probe10 : in STD_LOGIC_VECTOR ( 1 downto 0 );
@@ -80,7 +80,7 @@ architecture STRUCTURE of bd_f60c is
     slot_0_axis_tvalid : in STD_LOGIC;
     slot_0_axis_tdata : in STD_LOGIC_VECTOR ( 31 downto 0 );
     slot_0_axis_tlast : in STD_LOGIC;
-    slot_1_axi_awaddr : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    slot_1_axi_awaddr : in STD_LOGIC_VECTOR ( 4 downto 0 );
     slot_1_axi_awprot : in STD_LOGIC_VECTOR ( 2 downto 0 );
     slot_1_axi_awvalid : in STD_LOGIC;
     slot_1_axi_awready : in STD_LOGIC;
@@ -91,7 +91,7 @@ architecture STRUCTURE of bd_f60c is
     slot_1_axi_bresp : in STD_LOGIC_VECTOR ( 1 downto 0 );
     slot_1_axi_bvalid : in STD_LOGIC;
     slot_1_axi_bready : in STD_LOGIC;
-    slot_1_axi_araddr : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    slot_1_axi_araddr : in STD_LOGIC_VECTOR ( 4 downto 0 );
     slot_1_axi_arprot : in STD_LOGIC_VECTOR ( 2 downto 0 );
     slot_1_axi_arvalid : in STD_LOGIC;
     slot_1_axi_arready : in STD_LOGIC;
@@ -102,7 +102,7 @@ architecture STRUCTURE of bd_f60c is
     m_slot_0_axis_tvalid : out STD_LOGIC;
     m_slot_0_axis_tdata : out STD_LOGIC_VECTOR ( 31 downto 0 );
     m_slot_0_axis_tlast : out STD_LOGIC;
-    m_slot_1_axi_awaddr : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    m_slot_1_axi_awaddr : out STD_LOGIC_VECTOR ( 4 downto 0 );
     m_slot_1_axi_awprot : out STD_LOGIC_VECTOR ( 2 downto 0 );
     m_slot_1_axi_awvalid : out STD_LOGIC;
     m_slot_1_axi_awready : out STD_LOGIC;
@@ -113,7 +113,7 @@ architecture STRUCTURE of bd_f60c is
     m_slot_1_axi_bresp : out STD_LOGIC_VECTOR ( 1 downto 0 );
     m_slot_1_axi_bvalid : out STD_LOGIC;
     m_slot_1_axi_bready : out STD_LOGIC;
-    m_slot_1_axi_araddr : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    m_slot_1_axi_araddr : out STD_LOGIC_VECTOR ( 4 downto 0 );
     m_slot_1_axi_arprot : out STD_LOGIC_VECTOR ( 2 downto 0 );
     m_slot_1_axi_arvalid : out STD_LOGIC;
     m_slot_1_axi_arready : out STD_LOGIC;
@@ -163,13 +163,13 @@ architecture STRUCTURE of bd_f60c is
   signal net_slot_0_axis_tvalid : STD_LOGIC;
   signal net_slot_1_axi_ar_cnt : STD_LOGIC_VECTOR ( 1 downto 0 );
   signal net_slot_1_axi_ar_ctrl : STD_LOGIC_VECTOR ( 1 downto 0 );
-  signal net_slot_1_axi_araddr : STD_LOGIC_VECTOR ( 3 downto 0 );
+  signal net_slot_1_axi_araddr : STD_LOGIC_VECTOR ( 4 downto 0 );
   signal net_slot_1_axi_arprot : STD_LOGIC_VECTOR ( 2 downto 0 );
   signal net_slot_1_axi_arready : STD_LOGIC;
   signal net_slot_1_axi_arvalid : STD_LOGIC;
   signal net_slot_1_axi_aw_cnt : STD_LOGIC_VECTOR ( 1 downto 0 );
   signal net_slot_1_axi_aw_ctrl : STD_LOGIC_VECTOR ( 1 downto 0 );
-  signal net_slot_1_axi_awaddr : STD_LOGIC_VECTOR ( 3 downto 0 );
+  signal net_slot_1_axi_awaddr : STD_LOGIC_VECTOR ( 4 downto 0 );
   signal net_slot_1_axi_awprot : STD_LOGIC_VECTOR ( 2 downto 0 );
   signal net_slot_1_axi_awready : STD_LOGIC;
   signal net_slot_1_axi_awvalid : STD_LOGIC;
@@ -213,7 +213,7 @@ architecture STRUCTURE of bd_f60c is
   attribute X_INTERFACE_PARAMETER of SLOT_0_AXIS_tdata : signal is "XIL_INTERFACENAME SLOT_0_AXIS, CLK_DOMAIN design_1_clk125, FREQ_HZ 125000000, HAS_TKEEP 0, HAS_TLAST 0, HAS_TREADY 0, HAS_TSTRB 0, INSERT_VIP 0, LAYERED_METADATA undef, PHASE 0.0, TDATA_NUM_BYTES 4, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 0";
   attribute X_INTERFACE_INFO of SLOT_1_AXI_araddr : signal is "xilinx.com:interface:aximm:1.0 SLOT_1_AXI ARADDR";
   attribute X_INTERFACE_MODE of SLOT_1_AXI_araddr : signal is "Monitor SlaveType";
-  attribute X_INTERFACE_PARAMETER of SLOT_1_AXI_araddr : signal is "XIL_INTERFACENAME SLOT_1_AXI, ADDR_WIDTH 4, ARUSER_WIDTH 0, AWUSER_WIDTH 0, BUSER_WIDTH 0, CLK_DOMAIN design_1_clk125, DATA_WIDTH 32, FREQ_HZ 125000000, HAS_BRESP 1, HAS_BURST 0, HAS_CACHE 0, HAS_LOCK 0, HAS_PROT 1, HAS_QOS 0, HAS_REGION 0, HAS_RRESP 1, HAS_WSTRB 1, ID_WIDTH 0, INSERT_VIP 0, MAX_BURST_LENGTH 1, NUM_READ_OUTSTANDING 8, NUM_READ_THREADS 4, NUM_WRITE_OUTSTANDING 8, NUM_WRITE_THREADS 4, PHASE 0.0, PROTOCOL AXI4LITE, READ_WRITE_MODE READ_WRITE, RUSER_BITS_PER_BYTE 0, RUSER_WIDTH 0, SUPPORTS_NARROW_BURST 0, WUSER_BITS_PER_BYTE 0, WUSER_WIDTH 0";
+  attribute X_INTERFACE_PARAMETER of SLOT_1_AXI_araddr : signal is "XIL_INTERFACENAME SLOT_1_AXI, ADDR_WIDTH 5, ARUSER_WIDTH 0, AWUSER_WIDTH 0, BUSER_WIDTH 0, CLK_DOMAIN design_1_clk125, DATA_WIDTH 32, FREQ_HZ 125000000, HAS_BRESP 1, HAS_BURST 0, HAS_CACHE 0, HAS_LOCK 0, HAS_PROT 1, HAS_QOS 0, HAS_REGION 0, HAS_RRESP 1, HAS_WSTRB 1, ID_WIDTH 0, INSERT_VIP 0, MAX_BURST_LENGTH 1, NUM_READ_OUTSTANDING 8, NUM_READ_THREADS 4, NUM_WRITE_OUTSTANDING 8, NUM_WRITE_THREADS 4, PHASE 0.0, PROTOCOL AXI4LITE, READ_WRITE_MODE READ_WRITE, RUSER_BITS_PER_BYTE 0, RUSER_WIDTH 0, SUPPORTS_NARROW_BURST 0, WUSER_BITS_PER_BYTE 0, WUSER_WIDTH 0";
   attribute X_INTERFACE_INFO of SLOT_1_AXI_arprot : signal is "xilinx.com:interface:aximm:1.0 SLOT_1_AXI ARPROT";
   attribute X_INTERFACE_INFO of SLOT_1_AXI_awaddr : signal is "xilinx.com:interface:aximm:1.0 SLOT_1_AXI AWADDR";
   attribute X_INTERFACE_INFO of SLOT_1_AXI_awprot : signal is "xilinx.com:interface:aximm:1.0 SLOT_1_AXI AWPROT";
@@ -231,12 +231,12 @@ g_inst: component bd_f60c_g_inst_0
       m_slot_0_axis_tlast => net_slot_0_axis_tlast,
       m_slot_0_axis_tvalid => net_slot_0_axis_tvalid,
       m_slot_1_axi_ar_cnt(1 downto 0) => net_slot_1_axi_ar_cnt(1 downto 0),
-      m_slot_1_axi_araddr(3 downto 0) => net_slot_1_axi_araddr(3 downto 0),
+      m_slot_1_axi_araddr(4 downto 0) => net_slot_1_axi_araddr(4 downto 0),
       m_slot_1_axi_arprot(2 downto 0) => net_slot_1_axi_arprot(2 downto 0),
       m_slot_1_axi_arready => net_slot_1_axi_arready,
       m_slot_1_axi_arvalid => net_slot_1_axi_arvalid,
       m_slot_1_axi_aw_cnt(1 downto 0) => net_slot_1_axi_aw_cnt(1 downto 0),
-      m_slot_1_axi_awaddr(3 downto 0) => net_slot_1_axi_awaddr(3 downto 0),
+      m_slot_1_axi_awaddr(4 downto 0) => net_slot_1_axi_awaddr(4 downto 0),
       m_slot_1_axi_awprot(2 downto 0) => net_slot_1_axi_awprot(2 downto 0),
       m_slot_1_axi_awready => net_slot_1_axi_awready,
       m_slot_1_axi_awvalid => net_slot_1_axi_awvalid,
@@ -256,11 +256,11 @@ g_inst: component bd_f60c_g_inst_0
       slot_0_axis_tdata(31 downto 0) => SLOT_0_AXIS_tdata(31 downto 0),
       slot_0_axis_tlast => SLOT_0_AXIS_tlast,
       slot_0_axis_tvalid => SLOT_0_AXIS_tvalid,
-      slot_1_axi_araddr(3 downto 0) => SLOT_1_AXI_araddr(3 downto 0),
+      slot_1_axi_araddr(4 downto 0) => SLOT_1_AXI_araddr(4 downto 0),
       slot_1_axi_arprot(2 downto 0) => SLOT_1_AXI_arprot(2 downto 0),
       slot_1_axi_arready => SLOT_1_AXI_arready,
       slot_1_axi_arvalid => SLOT_1_AXI_arvalid,
-      slot_1_axi_awaddr(3 downto 0) => SLOT_1_AXI_awaddr(3 downto 0),
+      slot_1_axi_awaddr(4 downto 0) => SLOT_1_AXI_awaddr(4 downto 0),
       slot_1_axi_awprot(2 downto 0) => SLOT_1_AXI_awprot(2 downto 0),
       slot_1_axi_awready => SLOT_1_AXI_awready,
       slot_1_axi_awvalid => SLOT_1_AXI_awvalid,
@@ -294,10 +294,10 @@ ila_lib: component bd_f60c_ila_lib_0
       probe2(0) => net_slot_0_axis_tlast,
       probe20(1 downto 0) => net_slot_1_axi_r_ctrl(1 downto 0),
       probe3(1 downto 0) => net_slot_1_axi_ar_cnt(1 downto 0),
-      probe4(3 downto 0) => net_slot_1_axi_araddr(3 downto 0),
+      probe4(4 downto 0) => net_slot_1_axi_araddr(4 downto 0),
       probe5(2 downto 0) => net_slot_1_axi_arprot(2 downto 0),
       probe6(1 downto 0) => net_slot_1_axi_aw_cnt(1 downto 0),
-      probe7(3 downto 0) => net_slot_1_axi_awaddr(3 downto 0),
+      probe7(4 downto 0) => net_slot_1_axi_awaddr(4 downto 0),
       probe8(2 downto 0) => net_slot_1_axi_awprot(2 downto 0),
       probe9(1 downto 0) => net_slot_1_axi_b_cnt(1 downto 0)
     );

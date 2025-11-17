@@ -67,16 +67,16 @@ vhdl xil_defaultlib  \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/29b9/sim/fir64_I.vhd" \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/5af9/sim/fir40_Q.vhd" \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/50f9/sim/fir40_I.vhd" \
-"../../../bd/design_1/ipshared/b2a0/hdl/full_radio_v1_0_S00_AXI.vhd" \
-"../../../bd/design_1/ipshared/b2a0/hdl/full_radio_v1_0.vhd" \
-"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/b2a0/hdl/radio_chain.vhd" \
+"../../../bd/design_1/ipshared/2712/hdl/full_radio_v1_0_S00_AXI.vhd" \
+"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/2712/hdl/radio_chain.vhd" \
+"../../../bd/design_1/ipshared/2712/hdl/full_radio_v1_0.vhd" \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/sim/design_1_full_radio_0_0.vhd" \
 "../../../bd/design_1/ipshared/e8d1/src/clkdivider.vhd" \
 "../../../bd/design_1/ipshared/e8d1/src/low_level_dac_if.vhd" \
 "../../../bd/design_1/ip/design_1_lowlevel_dac_intfc_0_0/sim/design_1_lowlevel_dac_intfc_0_0.vhd" \
 "../../../bd/design_1/ip/design_1_rst_ps7_0_125M_0/sim/design_1_rst_ps7_0_125M_0.vhd" \
-"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/sim/bd_f60c.vhd" \
 "../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_0/sim/bd_f60c_ila_lib_0.vhd" \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/sim/bd_f60c.vhd" \
 "../../../bd/design_1/ip/design_1_system_ila_0_0/sim/design_1_system_ila_0_0.vhd" \
 "../../../bd/design_1/sim/design_1.vhd" \
 

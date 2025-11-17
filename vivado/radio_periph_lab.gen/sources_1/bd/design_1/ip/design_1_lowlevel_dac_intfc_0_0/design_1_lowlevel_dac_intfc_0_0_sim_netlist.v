@@ -4,8 +4,8 @@
 // Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
 // Date        : Mon Oct 27 10:43:25 2025
 // Host        : DESKTOP-2G2NMFR running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode funcsim
-//               c:/Users/phill/radio_periph_lab/vivado/radio_periph_lab.gen/sources_1/bd/design_1/ip/design_1_lowlevel_dac_intfc_0_0/design_1_lowlevel_dac_intfc_0_0_sim_netlist.v
+// Command     : write_verilog -force -mode funcsim -rename_top design_1_lowlevel_dac_intfc_0_0 -prefix
+//               design_1_lowlevel_dac_intfc_0_0_ design_1_lowlevel_dac_intfc_0_0_sim_netlist.v
 // Design      : design_1_lowlevel_dac_intfc_0_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -13,50 +13,6 @@
 // --------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CHECK_LICENSE_TYPE = "design_1_lowlevel_dac_intfc_0_0,lowlevel_dac_intfc,{}" *) (* downgradeipidentifiedwarnings = "yes" *) (* ip_definition_source = "package_project" *) 
-(* x_core_info = "lowlevel_dac_intfc,Vivado 2025.1" *) 
-(* NotValidForBitStream *)
-module design_1_lowlevel_dac_intfc_0_0
-   (resetn,
-    clk125,
-    data_word,
-    sdata,
-    lrck,
-    bclk,
-    mclk,
-    latched_data,
-    valid);
-  (* x_interface_info = "xilinx.com:signal:reset:1.0 resetn RST" *) (* x_interface_mode = "slave resetn" *) (* x_interface_parameter = "XIL_INTERFACENAME resetn, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input resetn;
-  (* x_interface_info = "xilinx.com:signal:clock:1.0 clk125 CLK" *) (* x_interface_mode = "slave clk125" *) (* x_interface_parameter = "XIL_INTERFACENAME clk125, ASSOCIATED_RESET resetn, ASSOCIATED_BUSIF data_in, FREQ_TOLERANCE_HZ -1, FREQ_HZ 125000000, PHASE 0.0, CLK_DOMAIN design_1_clk125, INSERT_VIP 0" *) input clk125;
-  (* x_interface_info = "xilinx.com:interface:axis:1.0 data_in TDATA" *) (* x_interface_mode = "slave data_in" *) (* x_interface_parameter = "XIL_INTERFACENAME data_in, TDATA_NUM_BYTES 4, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 0, HAS_TREADY 1, HAS_TSTRB 0, HAS_TKEEP 0, HAS_TLAST 0, FREQ_HZ 125000000, PHASE 0.0, CLK_DOMAIN design_1_clk125, LAYERED_METADATA undef, INSERT_VIP 0" *) input [31:0]data_word;
-  output sdata;
-  output lrck;
-  output bclk;
-  output mclk;
-  (* x_interface_info = "xilinx.com:interface:axis:1.0 data_in TREADY" *) output latched_data;
-  (* x_interface_info = "xilinx.com:interface:axis:1.0 data_in TVALID" *) input valid;
-
-  wire bclk;
-  wire clk125;
-  wire [31:0]data_word;
-  wire latched_data;
-  wire lrck;
-  wire mclk;
-  wire resetn;
-  wire sdata;
-
-  design_1_lowlevel_dac_intfc_0_0_lowlevel_dac_intfc U0
-       (.bclk_i_reg_0(bclk),
-        .clk125(clk125),
-        .data_word(data_word),
-        .latched_data(latched_data),
-        .lrck(lrck),
-        .mclk(mclk),
-        .resetn(resetn),
-        .sdata(sdata));
-endmodule
-
-(* ORIG_REF_NAME = "clkdivider" *) 
 module design_1_lowlevel_dac_intfc_0_0_clkdivider
    (\cnt_reg[0]_0 ,
     mclk,
@@ -325,7 +281,49 @@ module design_1_lowlevel_dac_intfc_0_0_clkdivider__parameterized0
         .O(toggle_bclk));
 endmodule
 
-(* ORIG_REF_NAME = "lowlevel_dac_intfc" *) 
+(* CHECK_LICENSE_TYPE = "design_1_lowlevel_dac_intfc_0_0,lowlevel_dac_intfc,{}" *) (* downgradeipidentifiedwarnings = "yes" *) (* ip_definition_source = "package_project" *) 
+(* x_core_info = "lowlevel_dac_intfc,Vivado 2025.1" *) 
+(* NotValidForBitStream *)
+module design_1_lowlevel_dac_intfc_0_0
+   (resetn,
+    clk125,
+    data_word,
+    sdata,
+    lrck,
+    bclk,
+    mclk,
+    latched_data,
+    valid);
+  (* x_interface_info = "xilinx.com:signal:reset:1.0 resetn RST" *) (* x_interface_mode = "slave resetn" *) (* x_interface_parameter = "XIL_INTERFACENAME resetn, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input resetn;
+  (* x_interface_info = "xilinx.com:signal:clock:1.0 clk125 CLK" *) (* x_interface_mode = "slave clk125" *) (* x_interface_parameter = "XIL_INTERFACENAME clk125, ASSOCIATED_RESET resetn, ASSOCIATED_BUSIF data_in, FREQ_TOLERANCE_HZ -1, FREQ_HZ 125000000, PHASE 0.0, CLK_DOMAIN design_1_clk125, INSERT_VIP 0" *) input clk125;
+  (* x_interface_info = "xilinx.com:interface:axis:1.0 data_in TDATA" *) (* x_interface_mode = "slave data_in" *) (* x_interface_parameter = "XIL_INTERFACENAME data_in, TDATA_NUM_BYTES 4, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 0, HAS_TREADY 1, HAS_TSTRB 0, HAS_TKEEP 0, HAS_TLAST 0, FREQ_HZ 125000000, PHASE 0.0, CLK_DOMAIN design_1_clk125, LAYERED_METADATA undef, INSERT_VIP 0" *) input [31:0]data_word;
+  output sdata;
+  output lrck;
+  output bclk;
+  output mclk;
+  (* x_interface_info = "xilinx.com:interface:axis:1.0 data_in TREADY" *) output latched_data;
+  (* x_interface_info = "xilinx.com:interface:axis:1.0 data_in TVALID" *) input valid;
+
+  wire bclk;
+  wire clk125;
+  wire [31:0]data_word;
+  wire latched_data;
+  wire lrck;
+  wire mclk;
+  wire resetn;
+  wire sdata;
+
+  design_1_lowlevel_dac_intfc_0_0_lowlevel_dac_intfc U0
+       (.bclk_i_reg_0(bclk),
+        .clk125(clk125),
+        .data_word(data_word),
+        .latched_data(latched_data),
+        .lrck(lrck),
+        .mclk(mclk),
+        .resetn(resetn),
+        .sdata(sdata));
+endmodule
+
 module design_1_lowlevel_dac_intfc_0_0_lowlevel_dac_intfc
    (sdata,
     bclk_i_reg_0,

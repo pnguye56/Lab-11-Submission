@@ -22,7 +22,8 @@
       },
       "rst_ps7_0_125M": "",
       "system_ila_0": "",
-      "xpm_cdc_gen_0": ""
+      "xpm_cdc_gen_0": "",
+      "xlconstant_0": ""
     },
     "interface_ports": {
       "DDR": {
@@ -1816,6 +1817,14 @@
             "value": "2"
           }
         }
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "design_1_xlconstant_0_0",
+        "xci_path": "ip\\design_1_xlconstant_0_0\\design_1_xlconstant_0_0.xci",
+        "inst_hier_path": "xlconstant_0",
+        "has_run_ip_tcl": "true"
       }
     },
     "interface_nets": {
@@ -1928,6 +1937,12 @@
           "system_ila_0/clk",
           "xpm_cdc_gen_0/dest_clk",
           "full_radio_0/s00_axi_aclk"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "full_radio_0/m_axis_tready"
         ]
       },
       "xpm_cdc_gen_0_dest_rst_out": {

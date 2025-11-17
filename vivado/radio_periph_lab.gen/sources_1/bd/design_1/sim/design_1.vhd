@@ -2,7 +2,7 @@
 --Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
---Date        : Mon Nov  3 12:23:19 2025
+--Date        : Thu Nov  6 13:26:21 2025
 --Host        : DESKTOP-2G2NMFR running 64-bit major release  (build 9200)
 --Command     : generate_target design_1.bd
 --Design      : design_1
@@ -590,7 +590,7 @@ entity design_1 is
     sdata : out STD_LOGIC
   );
   attribute CORE_GENERATION_INFO : string;
-  attribute CORE_GENERATION_INFO of design_1 : entity is "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VHDL,numBlks=10,numReposBlks=8,numNonXlnxBlks=2,numHierBlks=2,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_clkrst_cnt=1,synth_mode=Hierarchical}";
+  attribute CORE_GENERATION_INFO of design_1 : entity is "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VHDL,numBlks=11,numReposBlks=9,numNonXlnxBlks=2,numHierBlks=2,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_clkrst_cnt=1,synth_mode=Hierarchical}";
   attribute HW_HANDOFF : string;
   attribute HW_HANDOFF of design_1 : entity is "design_1.hwdef";
 end design_1;
@@ -764,6 +764,11 @@ architecture STRUCTURE of design_1 is
     src_rst : in STD_LOGIC
   );
   end component design_1_xpm_cdc_gen_0_0;
+  component design_1_xlconstant_0_0 is
+  port (
+    dout : out STD_LOGIC_VECTOR ( 0 to 0 )
+  );
+  end component design_1_xlconstant_0_0;
   signal full_radio_0_m_axis_tdata : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal full_radio_0_m_axis_tvalid : STD_LOGIC;
   signal processing_system7_0_FCLK_CLK0 : STD_LOGIC;
@@ -867,6 +872,7 @@ architecture STRUCTURE of design_1 is
   attribute DONT_TOUCH of ps7_0_axi_periph_M00_AXI_WVALID : signal is std.standard.true;
   signal rst_ps7_0_125M_peripheral_aresetn : STD_LOGIC_VECTOR ( 0 to 0 );
   signal s00_axi_aclk_0_1 : STD_LOGIC;
+  signal xlconstant_0_dout : STD_LOGIC_VECTOR ( 0 to 0 );
   signal xpm_cdc_gen_0_dest_rst_out : STD_LOGIC;
   signal NLW_full_radio_0_m_axis_tlast_UNCONNECTED : STD_LOGIC;
   signal NLW_lowlevel_dac_intfc_0_latched_data_UNCONNECTED : STD_LOGIC;
@@ -921,7 +927,7 @@ full_radio_0: component design_1_full_radio_0_0
       m_axis_aresetn => rst_ps7_0_125M_peripheral_aresetn(0),
       m_axis_tdata(31 downto 0) => full_radio_0_m_axis_tdata(31 downto 0),
       m_axis_tlast => NLW_full_radio_0_m_axis_tlast_UNCONNECTED,
-      m_axis_tready => '0',
+      m_axis_tready => xlconstant_0_dout(0),
       m_axis_tvalid => full_radio_0_m_axis_tvalid,
       s00_axi_aclk => s00_axi_aclk_0_1,
       s00_axi_araddr(4 downto 0) => ps7_0_axi_periph_M00_AXI_ARADDR(4 downto 0),
@@ -1136,6 +1142,10 @@ system_ila_0: component design_1_system_ila_0_0
       SLOT_1_AXI_wvalid => ps7_0_axi_periph_M00_AXI_WVALID,
       clk => s00_axi_aclk_0_1,
       resetn => xpm_cdc_gen_0_dest_rst_out
+    );
+xlconstant_0: component design_1_xlconstant_0_0
+     port map (
+      dout(0) => xlconstant_0_dout(0)
     );
 xpm_cdc_gen_0: component design_1_xpm_cdc_gen_0_0
      port map (

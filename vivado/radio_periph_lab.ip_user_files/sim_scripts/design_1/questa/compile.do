@@ -19,6 +19,7 @@ vlib questa_lib/msim/proc_sys_reset_v5_0_17
 vlib questa_lib/msim/gigantic_mux
 vlib questa_lib/msim/xlconcat_v2_1_7
 vlib questa_lib/msim/xpm_cdc_gen_v1_0_5
+vlib questa_lib/msim/xlconstant_v1_1_10
 vlib questa_lib/msim/fifo_generator_v13_2_13
 vlib questa_lib/msim/axi_clock_converter_v2_1_34
 vlib questa_lib/msim/generic_baseblocks_v2_1_2
@@ -44,6 +45,7 @@ vmap proc_sys_reset_v5_0_17 questa_lib/msim/proc_sys_reset_v5_0_17
 vmap gigantic_mux questa_lib/msim/gigantic_mux
 vmap xlconcat_v2_1_7 questa_lib/msim/xlconcat_v2_1_7
 vmap xpm_cdc_gen_v1_0_5 questa_lib/msim/xpm_cdc_gen_v1_0_5
+vmap xlconstant_v1_1_10 questa_lib/msim/xlconstant_v1_1_10
 vmap fifo_generator_v13_2_13 questa_lib/msim/fifo_generator_v13_2_13
 vmap axi_clock_converter_v2_1_34 questa_lib/msim/axi_clock_converter_v2_1_34
 vmap generic_baseblocks_v2_1_2 questa_lib/msim/generic_baseblocks_v2_1_2
@@ -138,9 +140,9 @@ vcom -work xil_defaultlib  -93  \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/29b9/sim/fir64_I.vhd" \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/5af9/sim/fir40_Q.vhd" \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/50f9/sim/fir40_I.vhd" \
-"../../../bd/design_1/ipshared/b2a0/hdl/full_radio_v1_0_S00_AXI.vhd" \
-"../../../bd/design_1/ipshared/b2a0/hdl/full_radio_v1_0.vhd" \
-"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/b2a0/hdl/radio_chain.vhd" \
+"../../../bd/design_1/ipshared/2712/hdl/full_radio_v1_0_S00_AXI.vhd" \
+"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/2712/hdl/radio_chain.vhd" \
+"../../../bd/design_1/ipshared/2712/hdl/full_radio_v1_0.vhd" \
 "../../../bd/design_1/ip/design_1_full_radio_0_0/sim/design_1_full_radio_0_0.vhd" \
 "../../../bd/design_1/ipshared/e8d1/src/clkdivider.vhd" \
 "../../../bd/design_1/ipshared/e8d1/src/low_level_dac_if.vhd" \
@@ -163,7 +165,6 @@ vcom -work proc_sys_reset_v5_0_17  -93  \
 
 vcom -work xil_defaultlib  -93  \
 "../../../bd/design_1/ip/design_1_rst_ps7_0_125M_0/sim/design_1_rst_ps7_0_125M_0.vhd" \
-"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/sim/bd_f60c.vhd" \
 "../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_0/sim/bd_f60c_ila_lib_0.vhd" \
 
 vlog -work gigantic_mux  -incr -mfcu  "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/6cfa/hdl" "+incdir+../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/5431/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/4e08/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/537f/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/d41f/hdl/verilog" "+incdir+C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" \
@@ -184,6 +185,7 @@ vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../radio_periph_lab.ge
 "../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/ip/ip_6/sim/bd_f60c_slot_1_r_0.v" \
 
 vcom -work xil_defaultlib  -93  \
+"../../../bd/design_1/ip/design_1_system_ila_0_0/bd_0/sim/bd_f60c.vhd" \
 "../../../bd/design_1/ip/design_1_system_ila_0_0/sim/design_1_system_ila_0_0.vhd" \
 
 vlog -work xpm_cdc_gen_v1_0_5  -incr -mfcu  "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/6cfa/hdl" "+incdir+../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/5431/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/4e08/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/537f/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/d41f/hdl/verilog" "+incdir+C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" \
@@ -191,6 +193,12 @@ vlog -work xpm_cdc_gen_v1_0_5  -incr -mfcu  "+incdir+../../../../radio_periph_la
 
 vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/6cfa/hdl" "+incdir+../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/5431/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/4e08/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/537f/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/d41f/hdl/verilog" "+incdir+C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" \
 "../../../bd/design_1/ip/design_1_xpm_cdc_gen_0_0/sim/design_1_xpm_cdc_gen_0_0.v" \
+
+vlog -work xlconstant_v1_1_10  -incr -mfcu  "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/6cfa/hdl" "+incdir+../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/5431/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/4e08/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/537f/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/d41f/hdl/verilog" "+incdir+C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" \
+"../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/a165/hdl/xlconstant_v1_1_vl_rfs.v" \
+
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/6cfa/hdl" "+incdir+../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/5431/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/4e08/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/537f/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/d41f/hdl/verilog" "+incdir+C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" \
+"../../../bd/design_1/ip/design_1_xlconstant_0_0/sim/design_1_xlconstant_0_0.v" \
 
 vlog -work fifo_generator_v13_2_13  -incr -mfcu  "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/6cfa/hdl" "+incdir+../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/5431/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/4e08/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/537f/hdl/verilog" "+incdir+../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/d41f/hdl/verilog" "+incdir+C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" \
 "../../../../radio_periph_lab.gen/sources_1/bd/design_1/ipshared/dc46/simulation/fifo_generator_vlog_beh.v" \
